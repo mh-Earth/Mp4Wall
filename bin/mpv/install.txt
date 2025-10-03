@@ -1,0 +1,7 @@
+install mpv
+
+https://mpv.io/installation
+
+https://github.com/zhongfly/mpv-winbuild/releases (2025-10-02 12:15)
+
+(download and unzip the files here)
